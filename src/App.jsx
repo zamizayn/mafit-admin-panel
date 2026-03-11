@@ -13,6 +13,8 @@ import EditTrainerSchedule from './pages/EditTrainerSchedule';
 import Notification from './pages/Notification';
 import Transactions from './pages/Transactions';
 import Membership from './pages/Membership';
+import Settings from './pages/Settings';
+import CreateRole from './pages/CreateRole';
 import './App.css';
 
 function App() {
@@ -33,6 +35,8 @@ function App() {
         <Route path="/notifications" element={<Notification />} />
         <Route path="/transactions" element={<Transactions />} />
         <Route path="/membership" element={<Membership />} />
+        <Route path="/settings" element={<Settings />} />
+        <Route path="/settings/add-role" element={<CreateRole />} />
         <Route path="/" element={<Navigate to="/login" replace />} />
       </Routes>
     </Router>
